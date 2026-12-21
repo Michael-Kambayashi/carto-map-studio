@@ -1,0 +1,26 @@
+{
+  "name": "carto-map-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Carto Studio — Clean white GUI interactive vector map maker with smooth spline road deformation, internet heightmaps, elevation shading sliders, image-to-vector tracing, and SVG export",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4174",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}

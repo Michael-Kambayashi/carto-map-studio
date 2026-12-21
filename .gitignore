@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Local environment & editor files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.local
